@@ -1,0 +1,15 @@
+.env
+.env.*
+backend/config/Database.php
+
+vendor/
+node_modules/
+
+dist/
+build/
+*.log
+
+.vscode/
+.idea/
+.DS_store
+Thumbs.db

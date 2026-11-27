@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body class="bg-slate-900">
+    <!-- navbar -->
+    <div class="container mx-auto p-4">
+      <nav
+        class="flex flex-row justify-between p-4 bg-slate-800 border-b border-slate-700 text-white rounded-sm"
+      >
+        <div class="flex flex-row items-center gap-6">
+          <!-- Logo -->
+          <div>
+            <svg
+              role="img"
+              viewBox="0 0 24 24"
+              class="w-8 fill-current text-indigo-500"
+            >
+              <path
+                d="M12 0C5.388 0 0 5.388 0 12s5.388 12 12 12 12-5.388 12-12S18.629 0 12 0zm0 21.314c-5.133 0-9.297-4.164-9.297-9.297S6.867 2.72 12 2.72s9.297 4.164 9.297 9.297-4.164 9.297-9.297 9.297zM10.028 12l1.48 1.479-1.922 1.92-1.478-1.478-1.428 1.444-1.92-1.92L6.203 12l-1.377-1.377 1.92-1.904 1.36 1.377 1.411-1.41 1.921 1.903L10.03 12zm9.162-1.462-1.411 1.411 1.479 1.479-1.92 1.904-1.48-1.48-1.444 1.446-1.904-1.921 1.445-1.428-1.377-1.377 1.904-1.92 1.376 1.376 1.411-1.41 1.92 1.92z"
+              />
+            </svg>
+          </div>
+          <!-- // Logo // -->
+
+          <!-- page buttons -->
+          <div>
+            <ul class="flex flex-row">
+              <li
+                class="nav-page flex justify-center w-16 mx-5 p-1 rounded-md text-indigo-300 font-semibold bg-[rgb(79,57,246,0.4)] hover:bg-[rgb(79,57,246,0.25)]"
+              >
+                <a href="#">Home</a>
+              </li>
+              <li
+                class="nav-page flex justify-center w-16 mx-5 p-1 rounded-md text-indigo-50 hover:bg-[rgb(79,57,246,0.25)]"
+              >
+                <a href="###">Profile</a>
+              </li>
+            </ul>
+          </div>
+          <!-- // page buttons // -->
+        </div>
+        <div class="flex flex-row gap-5">
+          <button
+            class="bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-1 rounded-md"
+          >
+            Login
+          </button>
+          <button
+            class="bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-1 rounded-md"
+          >
+            Register
+          </button>
+        </div>
+      </nav>
+    </div>
+    <!-- // navbar // -->
+    <!-- posts container -->
+    <div class="container flex flex-row justify-center mx-auto p-4">
+      <!-- posts -->
+      <div id="posts" class="w-[70%] ">
+        <!-- post -->
+        <div
+          id="post"
+          class="lg:w-[50%] w-full border rounded-md text-white border-solid border-indigo-500 duration-300 bg-slate-800 my-6 mx-auto"
+        >
+          <!-- post header -->
+          <div
+            class="flex flex-row items-center gap-2 px-4 rounded-b-sm bg-[rgb(79,57,246,0.4)] py-1"
+          >
+            <!-- photo profile -->
+            <div
+              class="w-6 h-6 p-0 rounded-full border border-indigo-500 overflow-hidden flex items-center justify-center hover:scale-110 transition-transform"
+            >
+              <img
+                class="w-8 h-8 object-cover m-0"
+                src="./assets/user_photo.png"
+                alt="profile"
+              />
+            </div>
+            <!-- // photo profile // -->
+            <!-- user name -->
+            <p class="font-semibold text-sm text-indigo-200">@younes</p>
+            <!-- // user name // -->
+          </div>
+          <!-- // post header // -->
+          <!-- post body -->
+          <div class="p-2">
+            <div class="w-full">
+              <img class="w-full rounded-sm" src="./assets/tree.webp" alt="" />
+            </div>
+            <h6 class="text-xs text-indigo-700 mb-3">3 min ago</h6>
+            <h5 class="text-sm font-semibold mb-1">Hello world!</h5>
+            <p class="text-sm px-2">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Non
+              debitis obcaecati maiores quisquam veniam? Corporis asperiores
+              quaerat quo itaque inventore.
+            </p>
+            <hr class="text-indigo-500 my-3" />
+            <div class="flex flex-row items-center gap-2">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="size-4 fill-current text-indigo-400"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 0 1 .865-.501 48.172 48.172 0 0 0 3.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0 0 12 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018Z"
+                />
+              </svg>
+
+              <span class="text-sm">(3) comments</span>
+            </div>
+          </div>
+          <!--// post body // -->
+        </div>
+        <!-- // post // -->
+        <!-- post -->
+        <div
+          id="post"
+          class="lg:w-[50%] w-full border rounded-md text-white border-solid border-indigo-500 duration-300 bg-slate-800 my-6 mx-auto"
+        >
+          <!-- post header -->
+          <div
+            class="flex flex-row items-center gap-2 px-4 rounded-b-sm bg-[rgb(79,57,246,0.4)] py-1"
+          >
+            <!-- photo profile -->
+            <div
+              class="w-6 h-6 p-0 rounded-full border border-indigo-500 overflow-hidden flex items-center justify-center hover:scale-110 transition-transform"
+            >
+              <img
+                class="w-8 h-8 object-cover m-0"
+                src="./assets/user_photo.png"
+                alt="profile"
+              />
+            </div>
+            <!-- // photo profile // -->
+            <!-- user name -->
+            <p class="font-semibold text-sm text-indigo-200">@younes</p>
+            <!-- // user name // -->
+          </div>
+          <!-- // post header // -->
+          <!-- post body -->
+          <div class="p-2">
+            <div class="w-full">
+              <img class="w-full rounded-sm" src="./assets/tree.webp" alt="" />
+            </div>
+            <h6 class="text-xs text-indigo-700 mb-3">3 min ago</h6>
+            <h5 class="text-sm font-semibold mb-1">Hello world!</h5>
+            <p class="text-sm px-2">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Non
+              debitis obcaecati maiores quisquam veniam? Corporis asperiores
+              quaerat quo itaque inventore.
+            </p>
+            <hr class="text-indigo-500 my-3" />
+            <div class="flex flex-row items-center gap-2">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="size-4 fill-current text-indigo-400"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 0 1 .865-.501 48.172 48.172 0 0 0 3.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0 0 12 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018Z"
+                />
+              </svg>
+
+              <span class="text-sm">(3) comments</span>
+            </div>
+          </div>
+          <!--// post body // -->
+        </div>
+        <!-- // post // -->
+      </div>
+      <!-- // posts // -->
+    </div>
+    <!-- // posts container // -->
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
