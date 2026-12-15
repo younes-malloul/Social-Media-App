@@ -14,7 +14,7 @@ class AuthMiddleware
     public function handle()
     {
         try{
-            $authHeader = $_SERVER['HTTP_AUTHPRIZATION'] ?? $_SERVER['REDIRECT_HTTP_AUTHORIZATION'] ?? '' ;
+            $authHeader = $_SERVER['HTTP_AUTHORIZATION'] ?? $_SERVER['REDIRECT_HTTP_AUTHORIZATION'] ?? '' ;
             if ($authHeader === '' && function_exists('getallheaders')) {
                 $headers = getallheaders();
                 if (is_array($headers)) {

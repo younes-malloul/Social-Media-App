@@ -21,11 +21,11 @@ class FollowController
         ]);
     }
 
-    public function toggele($authUserId)
+    public function toggle($authUserId)
     {
         try {
             $data = json_decode(file_get_contents('php://input'), true);
-            $result = $this->followService->toggeleFollow($data, $authUserId);
+            $result = $this->followService->toggleFollow($data, $authUserId);
 
             http_response_code(200);
             echo json_encode([
