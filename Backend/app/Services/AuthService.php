@@ -17,10 +17,9 @@ class AuthService
     public function login($data)
     {
         if (
-            !isset($data["password"]) &&
-            !isset($data['email']) &&
-            empty(trim($data['password'])) &&
-            empty(trim($data['email']))
+            !isset($data['email'], $data['password']) ||
+            trim((string) $data['email']) === '' ||
+            trim((string) $data['password']) === ''
         ) {
             throw new Exception('password and email are required', 422);
         }

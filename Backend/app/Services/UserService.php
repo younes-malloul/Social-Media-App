@@ -1,4 +1,5 @@
 <?php
+
 require_once __DIR__ . '/../Models/User.php';
 
 class UserService
@@ -30,6 +31,14 @@ class UserService
             throw new Exception("username and email and password are required",422);
         }
         
+        if (!filter_var(trim($data["email"]), FILTER_VALIDATE_EMAIL)) {
+            throw new Exception("Invalid email address",422);
+        }
+
+        if (strlen($data["password"]) < 8) {
+            throw new Exception("Password must be at least 8 characters",422);
+        }
+
         if($this->userModel->getByemail($data["email"])) {
             throw new Exception("Email already exists",422);
         }

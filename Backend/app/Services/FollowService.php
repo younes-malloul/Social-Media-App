@@ -14,7 +14,7 @@ class FollowService
         $this->userModel = new User($db);
     }
 
-    public function toggeleFollow($data, int $authUserId)
+    public function toggleFollow($data, int $authUserId)
     {
         if (!isset($data['following_id'])) {
             throw new Exception('follower_id and following_id are required', 422);

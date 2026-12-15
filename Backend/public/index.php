@@ -1,5 +1,8 @@
 <?php
 header('content-type: application/json');
+header('X-Content-Type-Options: nosniff');
+header('X-Frame-Options: DENY');
+header('Referrer-Policy: no-referrer');
 set_error_handler(function ($severity, $message, $file, $line) {
 
     if (!(error_reporting() & $severity)) {
@@ -48,7 +51,7 @@ try {
     $router->add('GET', '/api/users/{id}/followers', FollowController::class, 'followers', false);
     $router->add('GET', '/api/users/{id}/following', FollowController::class, 'following', false);
     $router->add('POST', '/api/register', UserController::class, 'register', false);
-    $router->add('POST', 'api/users/{id}', UserController::class, 'show', false);
+    $router->add('GET', '/api/users/{id}', UserController::class, 'show', false);
 
     $router->add('POST', '/api/logout', AuthController::class, 'logout', true);
     $router->add('POST', '/api/likes', LikeController::class, 'toggle', true);
@@ -75,6 +78,3 @@ try {
         'message' => $e->getMessage(),
     ]);
 }
-
-
-

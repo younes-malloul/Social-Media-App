@@ -23,7 +23,7 @@ class User
     public function getById($id)
     {
         $id = (int) $id;
-        $query = "SELECT * FROM $this->table WHERE id = ? LIMIT 1";
+        $query = "SELECT id, username, email, bio, created_at FROM $this->table WHERE id = ? LIMIT 1";
         $stmt = $this->conn->prepare($query);
         if ($stmt && $stmt->execute([$id])) {
             return $stmt->fetch();

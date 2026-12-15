@@ -12,9 +12,11 @@ class Post
 
     public function getAll($limit = 100)
     {
+        $limit = max(1, min(100, (int) $limit));
         $query = " SELECT p.id, p.content, p.image_url, p.created_at, u.username , u.id as user_id
-         FROM  $this->table p JOIN users u ON p.user_id = u.id LIMIT $limit ORDER BY p.created_at DESC ";
+         FROM  $this->table p JOIN users u ON p.user_id = u.id ORDER BY p.created_at DESC LIMIT :limit ";
         $stmt = $this->conn->prepare($query);
+        $stmt->bindValue(':limit', $limit, PDO::PARAM_INT);
         $stmt->execute();
 
         return $stmt->fetchAll();
