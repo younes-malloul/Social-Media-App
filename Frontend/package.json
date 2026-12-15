@@ -1,14 +1,1 @@
-{
-  "dependencies": {
-    "@tailwindcss/vite": "^4.3.3",
-    "tailwindcss": "^4.3.3"
-  },
-  "devDependencies": {
-    "vite": "^8.3.1"
-  },
-  "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
-  }
-}
+{"dependencies":{"@tailwindcss/vite":"^4.3.3","axios":"^1.7.9","tailwindcss":"^4.3.3"},"devDependencies":{"vite":"^8.3.1"},"scripts":{"build":"vite build","dev":"vite","preview":"vite preview"}}
