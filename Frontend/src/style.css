@@ -1,1 +1,24 @@
 @import "tailwindcss";
+
+/* Dark app shell: smooth scrolling and a slim scrollbar that fits
+   the slate/indigo theme. */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0f172a;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #334155;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: transparent;
+}
